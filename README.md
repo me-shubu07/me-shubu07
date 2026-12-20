@@ -60,11 +60,16 @@ A face-matching system that searches for a reference face in images, video and l
 
 `Python` `OpenCV` `DeepFace (VGG-Face)` `Flask` `SMTP`
 
+### [AbhyasMitra AI](https://github.com/me-shubu07/abhyasmitra-ai)
+
+An offline-first Android study companion that turns PDFs, DOCX files and photos of notes into point-wise summaries, exam questions, MCQs and revision material in English, Hindi or Marathi. It runs on-device with a built-in extractive analyzer and optional LiteRT-LM models, with an optional Flask + Gemini backend for cloud AI, translation and audio.
+
+`Kotlin` `Jetpack Compose` `LiteRT-LM` `ML Kit` `Room` `Flask` `Gemini API`
+
 ---
 
 ## Also built
 
-- **AbhyasMitra AI** — AI-powered educational Android app that turns study material into structured, pointwise summaries. `Kotlin` `Jetpack Compose` `Python backend` `Gemini API`
 - **Medicine Data Visualization** — Diploma project exploring Tata 1mg medicine data through visual analysis.
 
 ---
@@ -81,6 +86,9 @@ A face-matching system that searches for a reference face in images, video and l
 
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![DeepFace](https://img.shields.io/badge/DeepFace-FF6F00?style=flat-square)
+![LiteRT-LM](https://img.shields.io/badge/LiteRT--LM-On--Device%20LLM-34A853?style=flat-square)
+![ML Kit](https://img.shields.io/badge/ML%20Kit-OCR-4285F4?style=flat-square)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
