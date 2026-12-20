@@ -11,6 +11,7 @@
 
 <a href="https://github.com/me-shubu07?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="#featured-projects"><img alt="Featured projects" src="https://img.shields.io/badge/Featured%20Projects-2563EB?style=for-the-badge"></a>
+<a href="https://www.linkedin.com/in/shubham-jadhav-a82088356"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="#contact"><img alt="Contact" src="https://img.shields.io/badge/Contact-16A34A?style=for-the-badge"></a>
 
 </div>
@@ -133,10 +134,10 @@ A face-matching system that searches for a reference face in images, video and l
 ## Contact
 
 - **GitHub:** [@me-shubu07](https://github.com/me-shubu07)
+- **LinkedIn:** [Shubham Jadhav](https://www.linkedin.com/in/shubham-jadhav-a82088356)
 - **Location:** Maharashtra, India
 
-<!-- Add your LinkedIn and public email before publishing:
-- **LinkedIn:** https://www.linkedin.com/in/your-handle
+<!-- Add your public email here when ready:
 - **Email:** you@example.com
 -->
 
