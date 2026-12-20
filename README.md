@@ -5,148 +5,157 @@
   <img src="assets/banner-light.svg" width="100%" alt="Shubham R. Jadhav — AI &amp; ML Student, Python Developer, Android Developer">
 </picture>
 
-**AI &amp; ML Student · Python Developer · Android Developer**
+<br>
 
-*Building AI-powered applications*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1600&color=94A3B8&center=true&vCenter=true&width=620&height=42&lines=Turning+ideas+into+working+software;Building+on-device+AI+for+Android;Python+%C2%B7+Kotlin+%C2%B7+Machine+Learning">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1600&color=475569&center=true&vCenter=true&width=620&height=42&lines=Turning+ideas+into+working+software;Building+on-device+AI+for+Android;Python+%C2%B7+Kotlin+%C2%B7+Machine+Learning" alt="Turning ideas into working software · Building on-device AI for Android · Python · Kotlin · Machine Learning">
+</picture>
 
-<a href="https://github.com/me-shubu07?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="#featured-projects"><img alt="Featured projects" src="https://img.shields.io/badge/Featured%20Projects-2563EB?style=for-the-badge"></a>
-<a href="https://www.linkedin.com/in/shubham-jadhav-a82088356"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="#contact"><img alt="Contact" src="https://img.shields.io/badge/Contact-16A34A?style=for-the-badge"></a>
+<br>
+
+<a href="https://www.linkedin.com/in/shubham-jadhav-a82088356"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn — Shubham Jadhav"></a>&nbsp;
+<a href="#featured-projects"><img src="assets/btn-projects.svg" height="46" alt="Featured Projects"></a>&nbsp;
+<a href="https://github.com/me-shubu07"><img src="assets/btn-github.svg" height="46" alt="GitHub — me-shubu07"></a>
 
 </div>
 
----
+## About
 
-## About me
+I'm **Shubham R. Jadhav**, an Artificial Intelligence & Machine Learning engineering student from Maharashtra, India. I'm currently pursuing **SY B.Tech in AI & ML** (Direct Second Year) at **Ashokrao Mane Group of Institutions (AMGOI)**, after completing a **Diploma in AI & ML** with **87.53%** from Dr. Bapuji Salunkhe Institute of Engineering and Technology, Kolhapur.
 
-I'm an **Artificial Intelligence & Machine Learning** student from Maharashtra, India. I enjoy turning ideas into working software — from Android apps to Python-based computer vision tools — and I care about building things that are genuinely useful.
+My interest in AI comes from what it lets me build. I work mostly in **Python** — computer vision with OpenCV and DeepFace, Flask REST APIs, OCR and document processing — and I enjoy turning those ideas into **Android applications** with Kotlin and Jetpack Compose, including on-device AI with LiteRT-LM and ML Kit.
 
-- Pursuing **SY B.Tech in AI & ML** at Ashokrao Mane Group of Institutions (AMGOI)
-- Diploma in **AI & ML** with **87.53%**
-- Interned at **Live Tech India** — Python & AI track, with Power BI exposure
-- Open to **AI/ML and software engineering internships**
-
----
+I've put this into practice through projects like **AbhyasMitra AI**, an offline-first study companion for students, and **TraceBack Visualizer**, which explains Python tracebacks step by step. I also completed a **Python & AI internship track at Live Tech India**, with exposure to **Power BI**. Right now I'm strengthening my problem-solving and advanced AI/ML foundations, and I'm open to **AI/ML and software engineering internships**.
 
 ## Education
 
-| Qualification | Institute | Result |
-| --- | --- | --- |
-| **B.Tech — Artificial Intelligence & Machine Learning** | Ashokrao Mane Group of Institutions (AMGOI) | Pursuing · Direct Second Year |
-| **Diploma — Artificial Intelligence & Machine Learning** | Dr. Bapuji Salunkhe Institute of Engineering and Technology, Kolhapur | **87.53%** |
+**B.Tech — Artificial Intelligence & Machine Learning**  
+Ashokrao Mane Group of Institutions (AMGOI)  
+Pursuing · Direct Second Year
 
----
+**Diploma — Artificial Intelligence & Machine Learning**  
+Dr. Bapuji Salunkhe Institute of Engineering and Technology, Kolhapur  
+**87.53%** aggregate
 
 ## Experience
 
 **Python & AI Intern — Live Tech India**
+
 - Worked through a Python and Artificial Intelligence internship track.
 - Gained exposure to **Power BI** for data visualization and reporting.
 
----
+## Tech Stack
 
-## Featured projects
+**Programming**  
+![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-1E293B?style=flat-square&logo=kotlin&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-1E293B?style=flat-square)
 
-### [TraceBack Visualizer](https://github.com/me-shubu07/traceback-visualizer)
+**AI / ML**  
+![NumPy](https://img.shields.io/badge/NumPy-1E293B?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-1E293B?style=flat-square&logo=pandas&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-1E293B?style=flat-square&logo=opencv&logoColor=white) ![DeepFace](https://img.shields.io/badge/DeepFace-1E293B?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-1E293B?style=flat-square)
 
-An Android app that turns Python tracebacks into a step-by-step debugging story for beginners. A Python 3.10 analyzer runs **on-device** — submitted code is never executed.
+**Development**  
+![Android Studio](https://img.shields.io/badge/Android%20Studio-1E293B?style=flat-square&logo=androidstudio&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-1E293B?style=flat-square&logo=jetpackcompose&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-1E293B?style=flat-square&logo=flask&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1E293B?style=flat-square)
 
-`Kotlin` `Jetpack Compose` `Material 3` `Chaquopy` `Room` `Hilt`
+**Database**  
+![MySQL](https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-1E293B?style=flat-square&logo=sqlite&logoColor=white)
 
-### [AI Missing Person Identification](https://github.com/me-shubu07/ai-missing-person-identification)
+**Tools**  
+![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-1E293B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTIzLjE1IDIuNTg3TDE4LjIxLjIxYTEuNDk0IDEuNDk0IDAgMCAwLTEuNzA1LjI5bC05LjQ2IDguNjMtNC4xMi0zLjEyOGEuOTk5Ljk5OSAwIDAgMC0xLjI3Ni4wNTdMLjMyNyA3LjI2MUExIDEgMCAwIDAgLjMyNiA4Ljc0TDMuODk5IDEyIC4zMjYgMTUuMjZhMSAxIDAgMCAwIC4wMDEgMS40NzlMMS42NSAxNy45NGEuOTk5Ljk5OSAwIDAgMCAxLjI3Ni4wNTdsNC4xMi0zLjEyOCA5LjQ2IDguNjNhMS40OTIgMS40OTIgMCAwIDAgMS43MDQuMjlsNC45NDItMi4zNzdBMS41IDEuNSAwIDAgMCAyNCAyMC4wNlYzLjkzOWExLjUgMS41IDAgMCAwLS44NS0xLjM1MnptLTUuMTQ2IDE0Ljg2MUwxMC44MjYgMTJsNy4xNzgtNS40NDh2MTAuODk2eiIvPjwvc3ZnPg==&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-1E293B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEwIDEyYTEgMSAwIDAgMSAxIDF2MTFINGExIDEgMCAwIDEtMS0xVjEzYTEgMSAwIDAgMSAxLTFoNlptLTItLjVWN2ExIDEgMCAwIDEgMS0xaDZhMSAxIDAgMCAxIDEgMXYxN2gtNC41VjEzYTEuNSAxLjUgMCAwIDAtMS41LTEuNUg4Wm01LTZWMWExIDEgMCAwIDEgMS0xaDZhMSAxIDAgMCAxIDEgMXYyMmExIDEgMCAwIDEtMSAxaC0zLjVWN0ExLjUgMS41IDAgMCAwIDE1IDUuNWgtMloiLz48L3N2Zz4=&logoColor=white)
 
-A face-matching system that searches for a reference face in images, video and live camera feeds, draws annotated results and sends email alerts on a match.
+## Featured Projects
 
-`Python` `OpenCV` `DeepFace (VGG-Face)` `Flask` `SMTP`
+### AbhyasMitra AI
 
-### [AbhyasMitra AI](https://github.com/me-shubu07/abhyasmitra-ai)
+<a href="https://github.com/me-shubu07/abhyasmitra-ai"><img src="assets/projects/abhyasmitra.svg" width="100%" alt="AbhyasMitra AI — cover banner"></a>
 
-An offline-first Android study companion that turns PDFs, DOCX files and photos of notes into point-wise summaries, exam questions, MCQs and revision material in English, Hindi or Marathi. It runs on-device with a built-in extractive analyzer and optional LiteRT-LM models, with an optional Flask + Gemini backend for cloud AI, translation and audio.
+An offline-first Android study companion that turns PDFs, DOCX files and photos of notes into point-wise summaries, exam questions, MCQs and revision material in English, Hindi or Marathi. Core processing runs on-device with a built-in extractive analyzer and optional LiteRT-LM models, with an optional Flask + Gemini backend for cloud AI, translation and audio.
 
-`Kotlin` `Jetpack Compose` `LiteRT-LM` `ML Kit` `Room` `Flask` `Gemini API`
-
----
-
-## Also built
-
-- **Medicine Data Visualization** — Diploma project exploring Tata 1mg medicine data through visual analysis.
-
----
-
-## Tech stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
-
-**AI & Machine Learning**
-
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![DeepFace](https://img.shields.io/badge/DeepFace-FF6F00?style=flat-square)
-![LiteRT-LM](https://img.shields.io/badge/LiteRT--LM-On--Device%20LLM-34A853?style=flat-square)
-![ML Kit](https://img.shields.io/badge/ML%20Kit-OCR-4285F4?style=flat-square)
-![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Android**
-
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Material 3](https://img.shields.io/badge/Material%203-757575?style=flat-square&logo=materialdesign&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
-
-**Backend & Data**
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-0F766E?style=flat-square)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+**Stack** · `Kotlin` `Jetpack Compose` `LiteRT-LM` `ML Kit` `Room` `Flask` `Gemini API`  
+**Status** · Active development — Android app and optional Flask backend published  
+**Repository** · [me-shubu07/abhyasmitra-ai →](https://github.com/me-shubu07/abhyasmitra-ai)
 
 ---
 
-## Currently learning
+### TraceBack Visualizer
 
-- Data structures & algorithms for interviews
-- Backend development with FastAPI
-- Deploying machine learning models
+<a href="https://github.com/me-shubu07/traceback-visualizer"><img src="assets/projects/traceback-visualizer.svg" width="100%" alt="TraceBack Visualizer — cover banner"></a>
+
+An Android app that turns Python tracebacks into a step-by-step debugging story for beginners. A Python 3.10 analyzer runs on-device through Chaquopy — submitted code is never executed — covering ten error families with plain-English explanations, honest unknowns and a conservative suggested fix.
+
+**Stack** · `Kotlin` `Jetpack Compose` `Material 3` `Chaquopy` `Room` `Hilt` `Python 3.10`  
+**Status** · v0.1.0 — all six build phases complete · 72 tests passing  
+**Repository** · [me-shubu07/traceback-visualizer →](https://github.com/me-shubu07/traceback-visualizer)
 
 ---
 
-## GitHub stats
+### AI Missing Person Identification System
+
+<a href="https://github.com/me-shubu07/ai-missing-person-identification"><img src="assets/projects/ai-missing-person-identification.svg" width="100%" alt="AI Missing Person Identification System — cover banner"></a>
+
+A computer-vision system that searches for a reference face across images, recorded video and live camera feeds using DeepFace (VGG-Face) and OpenCV. It draws annotated matches with confidence scores and can send an email alert with the annotated frame attached.
+
+**Stack** · `Python` `OpenCV` `DeepFace (VGG-Face)` `Flask` `SMTP`  
+**Status** · Diploma project — published, with image, video and live-camera verification  
+**Repository** · [me-shubu07/ai-missing-person-identification →](https://github.com/me-shubu07/ai-missing-person-identification)
+
+---
+
+### Medicine Data Visualization
+
+<img src="assets/projects/medicine-data-visualization.svg" width="100%" alt="Medicine Data Visualization — cover banner">
+
+A diploma project exploring Tata 1mg medicine data through visual analysis.
+
+**Status** · Diploma project — repository and documentation in preparation  
+**Repository** · Coming soon
+
+## Currently Working On
+
+**Building**
+
+- **AbhyasMitra AI** — continuing development of the offline-first Android study companion and its on-device study pipeline.
+- **TraceBack Visualizer** — iterating on the v0.1.0 release of the on-device Python traceback explainer.
+
+**Learning & improving**
+
+- **Python and problem solving** — regular practice with data structures, algorithms and Python fundamentals.
+- **Advanced AI/ML** — deepening machine learning knowledge and learning to take models from prototype to real applications.
+
+## GitHub Activity
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=me-shubu07&show_icons=true&hide_rank=true&include_all_commits=true&theme=github_dark&hide_border=true">
-  <img src="https://github-readme-stats.vercel.app/api?username=me-shubu07&show_icons=true&hide_rank=true&include_all_commits=true&theme=default&hide_border=true" alt="GitHub stats" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=me-shubu07&theme=github_dark&bg_color=0B1220&title_color=F8FAFC&text_color=CBD5E1&icon_color=60A5FA&border_color=1E2B45">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=me-shubu07&theme=github&bg_color=FFFFFF&title_color=0F172A&text_color=334155&icon_color=2563EB&border_color=E2E8F0" width="100%" alt="GitHub profile summary for me-shubu07 — contributions, public repositories and activity calendar">
 </picture>
+
+<br>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=me-shubu07&theme=github-dark&hide_border=true">
-  <img src="https://streak-stats.demolab.com?user=me-shubu07&theme=default&hide_border=true" alt="Commit streak" height="165">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=me-shubu07&layout=compact&card_width=420&size_weight=0.5&count_weight=0.5&hide=html,batchfile,powershell,procfile&langs_count=6&theme=github_dark&hide_border=true&bg_color=0B1220&title_color=F8FAFC&text_color=CBD5E1&border_radius=12">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=me-shubu07&layout=compact&card_width=420&size_weight=0.5&count_weight=0.5&hide=html,batchfile,powershell,procfile&langs_count=6&hide_border=true&bg_color=FFFFFF&title_color=0F172A&text_color=334155&border_radius=12" alt="Most-used languages: Kotlin and Python">
 </picture>
+
+<br>
+
+<sub>Contribution activity, public repositories and most-used languages — updated automatically via <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">github-profile-summary-cards</a> and <a href="https://github.com/anuraghazra/github-readme-stats">github-readme-stats</a>.</sub>
 
 </div>
 
----
+## Connect
 
-## Contact
+I'm open to **AI/ML and software engineering internships**, collaboration and conversations about practical software.
 
-- **GitHub:** [@me-shubu07](https://github.com/me-shubu07)
-- **LinkedIn:** [Shubham Jadhav](https://www.linkedin.com/in/shubham-jadhav-a82088356)
-- **Location:** Maharashtra, India
+<a href="https://www.linkedin.com/in/shubham-jadhav-a82088356"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn — Shubham Jadhav"></a>&nbsp;
+<a href="https://github.com/me-shubu07"><img src="assets/btn-github.svg" height="46" alt="GitHub — me-shubu07"></a>
 
-<!-- Add your public email here when ready:
-- **Email:** you@example.com
--->
+Based in **Maharashtra, India** — the best way to reach me is on LinkedIn.
 
-Open to internship opportunities in AI/ML and software engineering.
+<div align="center">
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<sub>Thanks for stopping by — let's build something useful.</sub>
+
+</div>

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="TraceBack Visualizer cover banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050A16"/>
+      <stop offset="0.55" stop-color="#0A1122"/>
+      <stop offset="1" stop-color="#181238"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C4B5FD" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#3B3568" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#C084FC" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#C4B5FD" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#C4B5FD" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#C084FC" stop-opacity="0.28"/>
+      <stop offset="0.6" stop-color="#C084FC" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#C4B5FD" fill-opacity="0.18"/>
+    </pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#94A3B8" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="maskFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.5" stop-color="#000000"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="320" fill="url(#maskFade)"/></mask>
+    <clipPath id="clip"><rect width="1200" height="320" rx="24"/></clipPath>
+    <linearGradient id="warn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F472B6"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect x="720" y="0" width="480" height="320" fill="url(#dots)"/>
+    <circle cx="1015" cy="160" r="330" fill="url(#glowA)"/>
+    <circle cx="1180" cy="320" r="260" fill="url(#glowB)"/>
+    <text x="1158" y="286" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="196" font-weight="800" fill="#FFFFFF" fill-opacity="0.035">02</text>
+
+    <!-- motif -->
+    <g transform="translate(1015,160)">
+      
+      <!-- terminal window -->
+      <rect x="-138" y="-110" width="280" height="204" rx="16" fill="#0B1124" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.6"/>
+      <line x1="-138" y1="-72" x2="142" y2="-72" stroke="#A78BFA" stroke-opacity="0.25" stroke-width="1.2"/>
+      <circle cx="-114" cy="-91" r="5" fill="#F87171" fill-opacity="0.9"/>
+      <circle cx="-96" cy="-91" r="5" fill="#FBBF24" fill-opacity="0.9"/>
+      <circle cx="-78" cy="-91" r="5" fill="#34D399" fill-opacity="0.9"/>
+      <rect x="-40" y="-95" width="76" height="8" rx="4" fill="#A78BFA" fill-opacity="0.3"/>
+      <!-- code lines -->
+      <rect x="-112" y="-54" width="84" height="8" rx="4" fill="#94A3B8" fill-opacity="0.38"/>
+      <rect x="-96" y="-34" width="140" height="8" rx="4" fill="#A78BFA" fill-opacity="0.42"/>
+      <!-- failing line highlighted -->
+      <rect x="-120" y="-18" width="212" height="28" rx="7" fill="#F472B6" fill-opacity="0.13" stroke="#F472B6" stroke-opacity="0.6" stroke-width="1.3"/>
+      <rect x="-108" y="-8" width="116" height="8" rx="4" fill="#FBCFE8" fill-opacity="0.9"/>
+      <circle cx="72" cy="-4" r="7" fill="none" stroke="#F9A8D4" stroke-width="1.8"/>
+      <circle cx="72" cy="-4" r="2.6" fill="#F9A8D4"/>
+      <rect x="-112" y="22" width="150" height="8" rx="4" fill="#94A3B8" fill-opacity="0.32"/>
+      <rect x="-112" y="42" width="98" height="8" rx="4" fill="#94A3B8" fill-opacity="0.24"/>
+      <!-- step dots -->
+      <line x1="116" y1="-44" x2="116" y2="34" stroke="#A78BFA" stroke-opacity="0.28" stroke-width="1.4"/>
+      <circle cx="116" cy="-44" r="4" fill="#A78BFA" fill-opacity="0.45"/>
+      <circle cx="116" cy="-4" r="5.5" fill="#C084FC"/>
+      <circle cx="116" cy="-4" r="11" fill="none" stroke="#C084FC" stroke-opacity="0.55" stroke-width="1.4">
+        <animate attributeName="r" values="8;17;8" dur="3.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.6;0;0.6" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="116" cy="34" r="4" fill="#A78BFA" fill-opacity="0.45"/>
+      <!-- verified fix chip -->
+      <rect x="34" y="70" width="132" height="38" rx="11" fill="#0A1A22" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="56" cy="89" r="10" fill="#34D399" fill-opacity="0.18" stroke="#34D399" stroke-width="1.6"/>
+      <path d="M51 89 L54.6 92.6 L61.5 85.4" fill="none" stroke="#6EE7B7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="74" y="85" width="72" height="8" rx="4" fill="#6EE7B7" fill-opacity="0.55"/>
+      <!-- quiet marks -->
+      <path d="M-170 -106 H-160 M-165 -111 V-101" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M150 -82 H160 M155 -87 V-77" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round"/>
+    
+    </g>
+
+    <!-- copy -->
+    <text x="64" y="86" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" letter-spacing="2.4" fill="#C4B5FD">02  &#183;  ANDROID  &#183;  DEVELOPER TOOL</text>
+    <text x="64" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="0.2" fill="#F8FAFC">TraceBack Visualizer</text>
+    <text x="64" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="400" fill="#94A3B8">Python tracebacks explained step by step</text>
+
+    <!-- status pill -->
+    <rect x="64" y="246" width="307" height="34" rx="17" fill="#A78BFA" fill-opacity="0.10" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1.2"/>
+    <circle cx="84" cy="263" r="4" fill="#A78BFA"/>
+    <text x="98" y="267.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#C4B5FD">V0.1.0  &#183;  SIX PHASES COMPLETE</text>
+
+    <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="url(#frame)" stroke-width="2"/>
+  </g>
+</svg>

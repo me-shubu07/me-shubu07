@@ -1,25 +1,148 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Shubham R. Jadhav - AI and ML student, Python developer, Android developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Shubham R. Jadhav - AI and ML Student, Python Developer, Android Developer">
   <defs>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2563EB"/>
-      <stop offset="0.55" stop-color="#4F46E5"/>
-      <stop offset="1" stop-color="#7C3AED"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#F6F8FD"/>
+      <stop offset="1" stop-color="#E9EFFB"/>
     </linearGradient>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.3" fill="#D9E1EE"/>
+    <linearGradient id="nameFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563EB" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#CBD5E1" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="nodeFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="0.55" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.17"/>
+      <stop offset="0.55" stop-color="#3B82F6" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.15"/>
+      <stop offset="0.6" stop-color="#8B5CF6" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.10"/>
+      <stop offset="0.6" stop-color="#22D3EE" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#64748B" stroke-opacity="0.13" stroke-width="1"/>
     </pattern>
-    <clipPath id="round"><rect width="1200" height="300" rx="26"/></clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#2563EB" fill-opacity="0.16"/>
+    </pattern>
+    <linearGradient id="maskFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.42" stop-color="#000000"/>
+      <stop offset="0.8" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="340" fill="url(#maskFade)"/></mask>
+    <clipPath id="clip"><rect width="1200" height="340" rx="26"/></clipPath>
   </defs>
-  <g clip-path="url(#round)">
-    <rect width="1200" height="300" fill="#F7F9FC"/>
-    <rect width="1200" height="300" fill="url(#dots)" opacity="0.55"/>
-    <rect x="0" y="0" width="9" height="300" fill="url(#accent)"/>
-    <rect x="64" y="82" width="136" height="136" rx="30" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
-    <rect x="64" y="82" width="136" height="136" rx="30" fill="url(#accent)" opacity="0.14"/>
-    <text x="132" y="170" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="54" font-weight="700" fill="#1D4ED8">SJ</text>
-    <text x="238" y="128" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="56" font-weight="700" fill="#0F172A">Shubham R. Jadhav</text>
-    <text x="240" y="172" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="500" fill="#334155">AI &amp; ML Student  ·  Python Developer  ·  Android Developer</text>
-    <text x="240" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#1D4ED8">Building AI-powered applications</text>
-    <text x="1136" y="258" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" fill="#64748B">github.com/me-shubu07</text>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect x="640" y="0" width="560" height="340" fill="url(#dots)"/>
+    <circle cx="960" cy="30" r="340" fill="url(#glowA)"/>
+    <circle cx="1160" cy="310" r="300" fill="url(#glowB)"/>
+    <circle cx="760" cy="380" r="280" fill="url(#glowC)"/>
+
+    <!-- neural constellation -->
+    <circle cx="1012" cy="170" r="126" fill="none" stroke="#2563EB" stroke-opacity="0.18" stroke-width="1.2"/>
+    <circle cx="1012" cy="170" r="156" fill="none" stroke="#2563EB" stroke-opacity="0.18" stroke-width="1.2" stroke-dasharray="3 9"/>
+    <line x1="892" y1="128" x2="972" y2="96" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="892" y1="128" x2="972" y2="145" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="892" y1="128" x2="972" y2="195" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="892" y1="128" x2="972" y2="244" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="892" y1="170" x2="972" y2="96" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="892" y1="170" x2="972" y2="145" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="892" y1="170" x2="972" y2="195" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="892" y1="170" x2="972" y2="244" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="892" y1="212" x2="972" y2="96" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="892" y1="212" x2="972" y2="145" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="892" y1="212" x2="972" y2="195" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="892" y1="212" x2="972" y2="244" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="96" x2="1052" y2="122" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="96" x2="1052" y2="170" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="96" x2="1052" y2="218" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="145" x2="1052" y2="122" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="145" x2="1052" y2="170" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="145" x2="1052" y2="218" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="195" x2="1052" y2="122" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="195" x2="1052" y2="170" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="195" x2="1052" y2="218" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="244" x2="1052" y2="122" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="244" x2="1052" y2="170" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="972" y1="244" x2="1052" y2="218" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="1052" y1="122" x2="1132" y2="145" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="1052" y1="122" x2="1132" y2="196" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="1052" y1="170" x2="1132" y2="145" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="1052" y1="170" x2="1132" y2="196" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="1052" y1="218" x2="1132" y2="145" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <line x1="1052" y1="218" x2="1132" y2="196" stroke="#2563EB" stroke-opacity="0.15" stroke-width="1.1"/>
+    <polyline points="892,170 972,145 1052,170 1132,145" fill="none" stroke="url(#signal)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="892,128 972,195 1052,218 1132,196" fill="none" stroke="url(#signal)" stroke-width="1.4" stroke-opacity="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="892" cy="128" r="5" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="892" cy="170" r="15" fill="#2563EB" fill-opacity="0.12"/>
+    <circle cx="892" cy="170" r="6.5" fill="url(#nodeFill)" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="892" cy="170" r="9" fill="none" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.4"><animate attributeName="r" values="7;19;7" dur="4s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0;0.55" dur="4s" begin="0.0s" repeatCount="indefinite"/></circle>
+    <circle cx="892" cy="212" r="5" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="972" cy="96" r="5" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="972" cy="145" r="15" fill="#2563EB" fill-opacity="0.12"/>
+    <circle cx="972" cy="145" r="6.5" fill="url(#nodeFill)" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="972" cy="145" r="9" fill="none" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.4"><animate attributeName="r" values="7;19;7" dur="4s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0;0.55" dur="4s" begin="0.5s" repeatCount="indefinite"/></circle>
+    <circle cx="972" cy="195" r="5" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="972" cy="244" r="5" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="1052" cy="122" r="5" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="1052" cy="170" r="15" fill="#2563EB" fill-opacity="0.12"/>
+    <circle cx="1052" cy="170" r="6.5" fill="url(#nodeFill)" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="1052" cy="170" r="9" fill="none" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.4"><animate attributeName="r" values="7;19;7" dur="4s" begin="1.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0;0.55" dur="4s" begin="1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="1052" cy="218" r="5" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.7" stroke-width="1.5"/>
+    <circle cx="1132" cy="145" r="15" fill="#2563EB" fill-opacity="0.12"/>
+    <circle cx="1132" cy="145" r="6.5" fill="url(#nodeFill)" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="1132" cy="145" r="9" fill="none" stroke="#2563EB" stroke-opacity="0.55" stroke-width="1.4"><animate attributeName="r" values="7;19;7" dur="4s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0;0.55" dur="4s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1132" cy="196" r="5" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.7" stroke-width="1.5"/>
+    <path d="M863 62 H873 M868 57 V67" stroke="#2563EB" stroke-opacity="0.35" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    <path d="M1153 262 H1163 M1158 257 V267" stroke="#2563EB" stroke-opacity="0.35" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    <path d="M1100 66 H1108 M1104 62 V70" stroke="#2563EB" stroke-opacity="0.35" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    <path d="M838 268 H846 M842 264 V272" stroke="#2563EB" stroke-opacity="0.35" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+
+    <!-- identity block -->
+    <text x="72" y="92" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" font-weight="600" letter-spacing="2.6" fill="#2563EB">AI  &#183;  MACHINE LEARNING  &#183;  SOFTWARE ENGINEERING</text>
+    <text x="70" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="0.5" fill="url(#nameFill)">SHUBHAM R. JADHAV</text>
+    <rect x="72" y="196" width="92" height="4" rx="2" fill="url(#accent)"/>
+    <text x="72" y="243" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="1.3" fill="#334155">AI &amp; ML STUDENT  |  PYTHON DEVELOPER  |  ANDROID DEVELOPER</text>
+
+    <!-- status pills -->
+    <rect x="72" y="274" width="402" height="36" rx="18" fill="#10B981" fill-opacity="0.10" stroke="#10B981" stroke-opacity="0.38" stroke-width="1.2"/>
+    <circle cx="94" cy="292" r="4.5" fill="#10B981">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="108" y="297" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#047857">Open to AI/ML &amp; Software Engineering internships</text>
+    <rect x="488" y="274" width="206" height="36" rx="18" fill="#2563EB" fill-opacity="0.08" stroke="#2563EB" stroke-opacity="0.3" stroke-width="1.2"/>
+    <text x="506" y="296.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="#1D4ED8">github.com/me-shubu07</text>
+
+    <rect x="1" y="1" width="1198" height="338" rx="25" fill="none" stroke="url(#frame)" stroke-width="2"/>
   </g>
 </svg>

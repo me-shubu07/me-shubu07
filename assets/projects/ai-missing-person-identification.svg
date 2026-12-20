@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="AI Missing Person cover banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050A16"/>
+      <stop offset="0.55" stop-color="#0A1122"/>
+      <stop offset="1" stop-color="#251322"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDA4AF" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#4A2B3A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FB923C" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FDA4AF" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#FDA4AF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FDA4AF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FB923C" stop-opacity="0.28"/>
+      <stop offset="0.6" stop-color="#FB923C" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FB923C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#FDA4AF" fill-opacity="0.18"/>
+    </pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#94A3B8" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="maskFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.5" stop-color="#000000"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="320" fill="url(#maskFade)"/></mask>
+    <clipPath id="clip"><rect width="1200" height="320" rx="24"/></clipPath>
+    <linearGradient id="scanLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FB7185" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FDA4AF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FB7185" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FB7185" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="viewClip"><rect x="-106" y="-106" width="212" height="212" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)" mask="url(#gridMask)"/>
+    <rect x="720" y="0" width="480" height="320" fill="url(#dots)"/>
+    <circle cx="1015" cy="160" r="330" fill="url(#glowA)"/>
+    <circle cx="1180" cy="320" r="260" fill="url(#glowB)"/>
+    <text x="1158" y="286" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="196" font-weight="800" fill="#FFFFFF" fill-opacity="0.035">03</text>
+
+    <!-- motif -->
+    <g transform="translate(1015,160)">
+      
+      <!-- viewfinder backdrop -->
+      <rect x="-106" y="-106" width="212" height="212" rx="20" fill="#FB7185" fill-opacity="0.05" stroke="#FB7185" stroke-opacity="0.25" stroke-width="1.4"/>
+      <!-- face outline -->
+      <circle cx="0" cy="-14" r="40" fill="none" stroke="#FDA4AF" stroke-opacity="0.9" stroke-width="2.2"/>
+      <path d="M-58 78 C-55 42 -28 26 0 26 C28 26 55 42 58 78" fill="#FB7185" fill-opacity="0.08" stroke="#FB7185" stroke-opacity="0.85" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- animated scan beam -->
+      <g clip-path="url(#viewClip)">
+        <g>
+          <rect x="-106" y="-20" width="212" height="40" fill="url(#scanBand)"/>
+          <rect x="-100" y="-1.5" width="200" height="3" rx="1.5" fill="url(#scanLine)"/>
+          <animateTransform attributeName="transform" type="translate" values="0 -74; 0 74; 0 -74" dur="5s" repeatCount="indefinite"/>
+        </g>
+      </g>
+      <!-- corner brackets -->
+      <path d="M-106 -62 V-106 H-62" fill="none" stroke="#FB7185" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M62 -106 H106 V-62" fill="none" stroke="#FB7185" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-106 62 V106 H-62" fill="none" stroke="#FB7185" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M62 106 H106 V62" fill="none" stroke="#FB7185" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- match chip -->
+      <rect x="38" y="-134" width="126" height="34" rx="17" fill="#0B1220" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="58" cy="-117" r="4.5" fill="#34D399">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="70" y="-112.5" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#86EFAC">FACE MATCH</text>
+      <!-- quiet marks -->
+      <path d="M-170 -70 H-160 M-165 -75 V-65" stroke="#FB7185" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M140 112 H150 M145 107 V117" stroke="#FB923C" stroke-opacity="0.5" stroke-width="1.6" stroke-linecap="round"/>
+    
+    </g>
+
+    <!-- copy -->
+    <text x="64" y="76" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" letter-spacing="2.4" fill="#FDA4AF">03  &#183;  COMPUTER VISION  &#183;  FLASK</text>
+    <text x="64" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="0.2" fill="#F8FAFC">AI Missing Person</text>
+    <text x="64" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="0.2" fill="#F8FAFC">Identification System</text>
+    <text x="64" y="228" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" fill="#94A3B8">Find a face in images, video and live camera feeds</text>
+
+    <!-- status pill -->
+    <rect x="64" y="250" width="298" height="34" rx="17" fill="#FB7185" fill-opacity="0.10" stroke="#FB7185" stroke-opacity="0.38" stroke-width="1.2"/>
+    <circle cx="84" cy="267" r="4" fill="#FB7185"/>
+    <text x="98" y="271.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="1.4" fill="#FDA4AF">DIPLOMA PROJECT  &#183;  PUBLISHED</text>
+
+    <rect x="1" y="1" width="1198" height="318" rx="23" fill="none" stroke="url(#frame)" stroke-width="2"/>
+  </g>
+</svg>
